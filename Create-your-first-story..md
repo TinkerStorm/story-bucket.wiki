@@ -24,7 +24,7 @@ steps:
 
 ## Steps
 
-```
+```yaml
 steps:
   first-page:
     payload: |
