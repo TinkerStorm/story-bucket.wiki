@@ -82,6 +82,8 @@ steps:
 
 ### Structure (Steps - `steps.*`)
 
+| Field | Type | Description |
+| ----- | ---- | ----------- |
 | `{step_name}` | `object` | A step in the story |
 | `{step_name}.payload` | `string` or `object` | A [discord message payload](https://discord.com/developers/docs/resources/channel#message-object) to be sent back to the user, *if a string it will be resolved as an embed*. |
 | `{step_name}.components` | `array` | *If payload is `string`*, a list of components to be rendered in the message |
@@ -97,6 +99,8 @@ This property can accept a number of different values:
 - `object with an array map of [string, number]`: Randomly select an option based on the weighting, selected in order of the array.
 
 ### Structure (External)
+
+- `payload.embeds.*.color` can be specified as a number `347349`; a hex code `0x00ff00` or as the literal of `RANDOM` which will tell the engine to select a random color for the embed.
 
 #### Components (Buttons)
 
