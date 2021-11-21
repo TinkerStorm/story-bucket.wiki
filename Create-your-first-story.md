@@ -53,8 +53,8 @@ steps:
       truth: [truth-1, truth-2]
       # or - weighted chance
       truth:
-        - [truth-1, 0.4]
-        - [truth-2, 0.6]
+        truth-1: 0.4
+        truth-2: 0.6
 
   truth-page:
     payload:
@@ -94,9 +94,9 @@ steps:
 This property can accept a number of different values:
 
 - `"end"`: The story is over, the user has reached the end of the story.
-- `object`: A map of routing options for the next step.
-- `object with array`: Randomly select one of the options, selected in order of the array.
-- `object with an array map of [string, number]`: Randomly select an option based on the weighting, selected in order of the array.
+- object: A map of routing options for the next step.
+- object with array: Randomly select one of the options, selected in order of the array.
+- object with an embedded key-value pair of `{ [route: string]: number }`: Randomly select an option based on the weighting, selected in order of the array.
 
 ### Structure (External)
 
