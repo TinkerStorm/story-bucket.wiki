@@ -109,12 +109,31 @@ This property can accept a number of different values:
 - `components.*.label` - The label of the button
 - `components.*.custom_id` - A custom ID for the button, **used to decide where you go next in your story**.
 - `components.*.emoji` - [Partial Emoji](https://discord.com/developers/docs/resources/emoji#emoji-object), The emoji to use for the button.
-  > ```{ name: string or unicode char (i.e. 😎), id: Snowflake, animated: bool }`
-  > If `name` is a string, it will be used as the emoji name.
+  > `{ name, id, animated }`
+  > - `name`: string *as a discord emoji name* or a unicode emoji (i.e. 😀, 🥽)
+  > - `id?`: *force cast as a string* for identifying a custom emoji **REQUIRED IF CUSTOM**
+  > - `animated?`: (yes/no, true/false) - if the custom emoji is animated
+  ```yaml
+  components:
+      # unicode emote
+    - type: 2
+      style: 1
+      label: Button
+      custom_id: action
+      emoji:
+        name: 🎉
+      # custom emote
+    - type: 2
+      style: 2
+      label: Button
+      custom_id: next
+      emoji:
+        name: goose
+        id: "717399673140281464"
+  ```
 - `components.*.style` - [Button Styles](https://discord.dev/interactions/message-components#button-object-button-styles)
   - Primary: `1`
   - Secondary: `2`
   - Success: `3`
   - Danger: `4`
   - Link: `5` (uses `url` instead of `custom_id` like the rest of the styles)
-
