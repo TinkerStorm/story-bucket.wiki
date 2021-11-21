@@ -19,7 +19,7 @@ steps:
 | `title` | string | The title of your story |
 | `description` | string | A short description of the story, shown on the first message when your story begins. |
 | `author` | string | The author... oh that's you! :wave: |
-| `starts_with` | string | Where do you want the reader to begin? *More on this later.* |
+| `starts_with` | string | Where do you want the reader to begin? *Use one of the key's from `steps`.* |
 | `steps` | `object` | *This will be covered later.* |
 
 ## Steps
