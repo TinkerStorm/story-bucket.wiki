@@ -2,6 +2,8 @@ This page will take you through the basics of writing your own story for [Story 
 
 *This serves as a draft version of what is __intended__ to appear on a README or information channel.*
 
+### **Please see the updated version [here](https://tinkerstorm.github.io/story-engine/guides/write-a-story).**
+
 ## Metadata
 
 ```yaml
